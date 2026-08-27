@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor Gourmet - Contacto</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="body-contacto">
+
+  <header>
+        <div class="logo-container">
+          <img src="file:///C:/Users/Edwin/Downloads/gemini-svg.svg" alt="Logo Sabor Gourmet" class="logo-img">
+          <h1>Sabor Gourmet</h1>
+        </div>
+
+    <nav>
+      <ul>
+         <a href="inicio.html">Inicio</a>
+         <a href="index.html" style="color:#ff9999">Cerrar Sesion</a>
+         <a href="contactos.html">Contactos</a>
+         <a href="menu.html">Menú</a>
+         <a href="reservas.html">Reservación</a>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contacto-main">
+    <div class="card-contacto">
+      <h2>Sabor Gourmet</h2>
+      <span class="subtitulo-contacto">PONTE EN CONTACTO</span>
+      <p class="instruccion">¿Tienes alguna duda, evento privado o comentario? Escríbenos directamente.</p>
+
+      <form action="#" method="POST" class="form-contacto">
+        
+        <div class="campo-grupo">
+          <label for="nombre-contacto">Nombre Completo</label>
+          <input type="text" id="nombre-contacto" name="nombre" placeholder="Su nombre completo" required>
+        </div>
+
+        <div class="campo-doble">
+          <div class="campo-grupo">
+            <label for="email-contacto">Correo Electrónico</label>
+            <input type="email" id="email-contacto" name="email" placeholder="correo@ejemplo.com" required>
+          </div>
+          <div class="campo-grupo">
+            <label for="telefono-contacto">Teléfono</label>
+            <input type="tel" id="telefono-contacto" name="telefono" placeholder="+503 0000-0000">
+          </div>
+        </div>
+
+        <div class="campo-grupo">
+          <label for="asunto">Asunto</label>
+          <select id="asunto" name="asunto" required>
+            <option value="consulta">Consulta General</option>
+            <option value="evento">Eventos Privados / Catering</option>
+            <option value="sugerencia">Comentarios y Sugerencias</option>
+            <option value="otro">Otro Motivo</option>
+          </select>
+        </div>
+
+        <div class="campo-grupo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje aquí..." required></textarea>
+        </div>
+
+        <div class="botones-grupo">
+          <button type="submit" class="btn-enviar">ENVIAR MENSAJE</button>
+          <button type="reset" class="btn-limpiar-contacto">LIMPIAR FORMULARIO</button>
+        </div>
+
+      </form>
+
+      <div class="info-directa">
+        <p>Av. De la Torrefacción #1024, Zona Centro</p>
+        <p>+503 2222-7235 emailsabor@gmail.com</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <span> Horario: Lun - Dom: 7:00 AM - 9:00 PM</span>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 Sabor Gourmet. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
